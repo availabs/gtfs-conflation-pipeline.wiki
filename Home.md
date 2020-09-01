@@ -14,7 +14,7 @@ This combination of decomposition and transparency
 
 ## GTFS Specification Resources
 
-See the GTFS [wiki page](./GTFS_Specification.md)
+See the GTFS [wiki page](https://github.com/availabs/gtfs-conflation-pipeline/wiki/GTFS_Specification)
 
 ## Instructions
 
