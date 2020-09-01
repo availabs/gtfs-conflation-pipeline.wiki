@@ -103,6 +103,9 @@ $ ./run gtfs_conflation_map_join --output_dir output/cdta
 join GTFS shapes to conflation map: 274908.618ms
 ```
 
+See the output SQLite database's
+wiki [page](https://github.com/availabs/gtfs-conflation-pipeline/wiki/gtfs_conflation_map_join)
+
 ### Pipeline Stage 8: Join the GTFS scheduled bus traffic data to the AVAIL RIS/NPMRDS/OSM conflation_map
 
 Join the scheduled bus trips data to the RIS/NPMRDS/OSM conflation map segments.
