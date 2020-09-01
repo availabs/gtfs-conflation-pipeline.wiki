@@ -4,16 +4,13 @@
 
 ### gtfs_matches_conflation_map_join
 
-This table contains the pairings between GTFS shape segments
-and RIS/NPMRDS/OSM conflation map (conflation_map) segments.
+This table contains the pairings between
 
-The _(gtfs_shape_id, gtfs_shape_index, conflation_map_id, along_idx)_ tuple
-identifies the pairings.
+* GTFS shape segments
+* and RIS/NPMRDS/OSM conflation map (conflation_map) segments.
 
-The _conf_map_pre_len_ column contains the length in kilometers of the
-conflation map segment that precedes the paired GTFS shape segment.
-The _conf_map_post_len_ column contains the length that follows it.
-
+The __(gtfs_shape_id, gtfs_shape_index, conflation_map_id, along_idx)__ tuple
+identifies pairings.
 
 | name              | type    | pk | description                      | references (database.table.column)
 |-------------------|---------|----|----------------------------------|-------------------------------------------|
