@@ -26,7 +26,7 @@ identifies pairings.
 
 This table preserves the intermediary geospatial calculations used to create
 the [gtfs_matches_conflation_map_join](#gtfs_matches_conflation_map_join)
-table documented below. This date is preserved for QA and debugging purposes.
+table documented above. This data is preserved for QA and debugging purposes.
 
 | cid | name              | type    | pk |
 |-----|-------------------|---------|----|
