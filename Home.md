@@ -114,3 +114,7 @@ Join the scheduled bus trips data to the RIS/NPMRDS/OSM conflation map segments.
 $ ./run gtfs_conflation_schedule_join --output_dir output/cdta
 gtfs_conflation_schedule_join: 125068.536ms
 ```
+
+See the output SQLite database's
+wiki [page](https://github.com/availabs/gtfs-conflation-pipeline/wiki/gtfs_conflation_schedule_join)
+
