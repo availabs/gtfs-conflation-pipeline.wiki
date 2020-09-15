@@ -35,7 +35,7 @@ cp ./src/osrm_profiles/transit-car-based.lua ./node_modules/osrm/profiles/car.lu
 ### Pipeline Stage 1: Load the GTFS data into a SQLite database
 
 ```bash
-$ ./run load_raw_gtfs_into_sqlite --gtfs_zip data/gtfs/cdta/gtfs.zip --output_dir output/cdta
+$ ./run load_raw_gtfs_into_sqlite --agency_name cdta --gtfs_zip data/gtfs/cdta/gtfs.zip --output_dir output/cdta
 load raw gtfs: 6208.954ms
 ```
 
